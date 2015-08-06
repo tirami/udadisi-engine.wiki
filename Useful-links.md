@@ -1,0 +1,1 @@
+This website explains how to write a RESTful JSON API in Go: [http://thenewstack.io/make-a-restful-json-api-go/](http://thenewstack.io/make-a-restful-json-api-go/)
