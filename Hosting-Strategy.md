@@ -19,6 +19,9 @@ The database instance is currently a Relational Database Service (RDS) db.t2.mic
 The code for each of these parts is available from:  
 
 Engine:  https://github.com/tirami/udadisi-engine
+
 Frontend:  https://github.com/tirami/udadisi-frontend
+
 Twitter Miner: https://github.com/tirami/udadisi-twitter
+
 Web & RSS Miner:  https://github.com/tirami/udadisi-rss
