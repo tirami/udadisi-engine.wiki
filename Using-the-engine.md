@@ -14,6 +14,17 @@ Miners periodically extract key terms from a collection of data sources online. 
 
 You can set-up and manage data miners by navigating to `http://{your-engine-url-here}/admin/miners` and entering the password chosen when the engine was launched. 
 
+### Setting up a miner
+
+To set up a miner click 'Add miner'. You will see a form with various fields. The should be: 
+
+- Name - a name for the miner, this is just a description to help you distinguish it
+- Source - the nature of the sources the miner will extract from (this is used to filter the results on the front-end interface)
+- Location - the name of the city/location the mined data relates to. If it does not relate to any particular location, enter 'Unspecified', this is a special location name which will be displayed slightly differently on the front-end interface
+- Latitude and Longitude - the coordinates of the city/location. This should be in a decimal format such as: `-12.231` or `54.245`. NB, these values will be ignored for the unspecified location. 
+- Stop words - terms that you want ignored, this should be a list of words separated by a comma e.g. `test, http, really, global, time`
+- URL - the address of the miner server, this will depend on the type of sources that are being mined. At present there are two servers setup. One for twitter, and another for RSS feeds from blogs, news sites, and for academic journal updates from Science Direct.  
+
 ## First Time Setup / Database Reset
 
 You can set-up or reset the database by navigating to `http://{your-engine-url-here}/admin/`. 
