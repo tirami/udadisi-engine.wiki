@@ -12,11 +12,13 @@ If you get the message, `Database: pq: database "udadisi" does not exist`, then 
 
 Miners periodically extract key terms from a collection of data sources online. Over time the engine stores these terms and gives them a trending score based on various time intervals. 
 
-You can set-up and manage data miners by navigating to `http://{your-engine-url-here}/admin/miners` and entering the password chosen when the engine was launched. 
+You can set-up and manage data miners by navigating to `http://{your-engine-url-here}/admin/miners` and entering the password chosen when the engine was launched. At that address you should see a page with a list of miners and/or an option to 'Add Miner'. You should also see an option to 'Reset Miners' - this will remove all miners.
 
-### Setting up a miner
+### Creating or Editing a miner
 
-To set up a miner click 'Add miner'. You will see a form with various fields. The should be: 
+To set up a miner click 'Add miner'. To edit click 'Edit' on the row of the relevant miner to be updated. 
+
+You will see a form with various fields. These should be: 
 
 - Name - a name for the miner, this is just a description to help you distinguish it
 - Source - the nature of the sources the miner will extract from (this is used to filter the results on the front-end interface)
