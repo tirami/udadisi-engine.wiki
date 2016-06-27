@@ -1,6 +1,6 @@
 Go to the EB dashboard and hit 'Create new application' and then 'Create web server'. Follow the steps about naming the environment.
 
-Under 'Environment Type' choose 'Preconfigured - Docker > Go' as the 'Predefined configuration' and 'Single instance' in the 'Environment type' drop down. 
+Under 'Environment Type' choose 'Preconfigured - Go' as the 'Predefined configuration' and 'Single instance' in the 'Environment type' drop down. 
 
 Under application version you will need to upload the source files as a zip.
 
